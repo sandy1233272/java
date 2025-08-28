@@ -1,0 +1,119 @@
+ /* h1{
+
+    color: blue;
+}
+p{
+    color: green;
+}
+button{
+    color: cadetblue;
+    background-color: #255,0,0;
+
+}
+body{
+    background-color:white;
+}
+
+*{
+    color: black;
+} 
+#headingOne{
+    color: black;
+}
+#headingTwo{
+    color: brown;
+}
+.myclass{
+    color: aqua;
+}
+p{
+    text-align: left;
+}
+a{
+    text-decoration: none;
+}
+#xx{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#one{
+    font-size: 25px;
+    line-height: 20px;
+    text-transform: capitalize ;
+}
+#outer{
+    font-size: 15px;
+}
+#inner{
+    font-size: 5;
+} */
+/* h1{
+    text-align: center;
+    text-decoration: black underline;
+}
+#h1{
+    font-weight: normal;
+}
+#h2{
+    font-weight: bolder;
+} */
+
+/* 
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #000;
+    overflow: hidden;
+}
+
+.container {
+    position: absolute;
+    top: 20%;
+    height: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     flex-wrap: wrap;  
+}
+
+.circle {
+    position: absolute;
+    background: transparent;
+    width: calc(var(--i) * 2.5vmin);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 3px solid rgb(0, 255, 13);
+    transform-style: preserve-3d;
+    transform: rotateX(70deg) translateZ(50px);
+    animation: animate 3s ease-in-out calc(var(--i) * 0.008s) infinite;
+    box-shadow: 0 0 15px rgb(124, 124, 124);
+    inset: 0 0 15px rgb(124, 124, 124);
+}
+
+@keyframes animate {
+    0%, 
+    100% {
+        transform: rotateX(70deg) translateZ(50px) translateY(0);
+        filter: hue-rotate(0);
+    }
+    50% {
+        transform: rotateX(70deg) translateZ(50px) translateY(-50vmin);
+        filter: hue-rotate(360deg);
+    }
+} 
+  */
+
+ /* .xx{
+    width: 300px;
+;
+    display: flex;
+    justify-content: flex-end;
+}   */

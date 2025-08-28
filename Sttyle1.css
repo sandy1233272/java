@@ -1,0 +1,14 @@
+/*#box{
+    height: 250px;
+    width: 100px;
+    background-color: aquamarine;
+    color: white;
+    border: 1px solid black;
+} */
+
+.content{
+    color: red;
+}
+.newclass{
+    background-color: green;
+}
